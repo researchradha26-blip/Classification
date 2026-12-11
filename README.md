@@ -2,7 +2,7 @@
 
 Code, data splits and results for the paper:
 
-> **From Plasma-Cell Segmentation to Cell-Type Classification: A Multi-Seed Benchmark of Foundation-Model Features and a Cross-Laboratory Pipeline Study in Multiple Myeloma Microscopy.** *[Authors]*, *[Journal, year]* (under review).
+> **From Plasma-Cell Segmentation to Cell-Type Classification: A Multi-Seed Benchmark of Foundation-Model Features and a Cross-Laboratory Pipeline Study in Multiple Myeloma Microscopy.* (under review).
 
 The study has three experiments:
 
@@ -166,19 +166,3 @@ The splits can also be recomputed from the dataset: the notebook builds them fro
 SegPC plasma-cell recall (context 1.5, no normalisation, seed-0 models): DINOv2 fine-tuned 0.445 (Nikon 0.919, Olympus 0.404); ResNet-50 0.118. Pipeline end-to-end recall with DINOv2: 0.385.
 
 > **Note:** `external_seed0/` and `pipeline_seed0/` hold results for the seed-0 model of each architecture, as reported in the current manuscript. The 3-seed evaluation (session C) adds `results/external/` and `results/pipeline/`; update this note when those are added.
-
----
-
-## Citation
-```bibtex
-@article{paper2,
-  title   = {From Plasma-Cell Segmentation to Cell-Type Classification: A Multi-Seed Benchmark of Foundation-Model Features and a Cross-Laboratory Pipeline Study in Multiple Myeloma Microscopy},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]}
-}
-```
-Please also cite the datasets: Matek et al., *Blood* 138(20):1917–1927, 2021, and Gupta et al., *Medical Image Analysis* 83:102677, 2023.
-
-## Licence
-*[Choose a licence, e.g. MIT for the code. The datasets keep their own licences: CC BY 4.0 for Bone Marrow Cytomorphology, and SegPC-2021's terms on IEEE DataPort.]*
